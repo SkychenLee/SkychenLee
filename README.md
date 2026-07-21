@@ -17,6 +17,10 @@
 
 ---
 
+### 🎓 Education
+
+- 🏫 **University College Dublin (UCD)** — Master's degree in Computer Science (2021–2023)
+
 ### 🛠️ Currently Working On
 
 - 🤖 Building **general agent systems**
@@ -38,18 +42,6 @@
   <img src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge&logoColor=white" alt="vLLM" />
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SkychenLee&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=SkychenLee&theme=radical&hide_border=true&layout=compact" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SkychenLee&theme=radical&no-frame=true&no-bg=true&column=7" alt="Trophy" />
-</p>
-
 ### 🚀 Featured Projects
 
 <table>
@@ -64,16 +56,6 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/SkychenLee/AgentDevGuide">🤖 AgentDevGuide</a></h3>
-      <p align="center">Design docs and development guide for the NextAgent platform — an intelligent agent framework featuring recipes, component inventory, and a feature spec roadmap.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Agent-FF6F00?style=flat-square&logo=googlegemini&logoColor=white" />
-        <img src="https://img.shields.io/badge/LLM-7C3AED?style=flat-square&logo=huggingface&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/SkychenLee/ipcontroller">🛡️ ipcontroller</a></h3>
       <p align="center">A web-based SSH management system with real-time terminal interaction, IP firewall whitelist/blacklist control, and unified multi-server whitelist management.</p>
       <p align="center">
@@ -82,7 +64,9 @@
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3 align="center"><a href="https://github.com/SkychenLee/SkychenLee.github.io">🌐 Personal Blog</a></h3>
       <p align="center">My personal blog — notes on AI infra, agent engineering, and side projects.</p>
       <p align="center">

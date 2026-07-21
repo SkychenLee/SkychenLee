@@ -17,6 +17,10 @@
 
 ---
 
+### 🎓 教育背景
+
+- 🏫 **爱尔兰都柏林大学 (UCD)** — 计算机科学 硕士学位（2021–2023）
+
 ### 🛠️ 当前正在做
 
 - 🤖 构建**通用 Agent 系统**
@@ -38,18 +42,6 @@
   <img src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge&logoColor=white" alt="vLLM" />
 </p>
 
-### 📊 GitHub 统计
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SkychenLee&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=SkychenLee&theme=radical&hide_border=true&layout=compact" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SkychenLee&theme=radical&no-frame=true&no-bg=true&column=7" alt="Trophy" />
-</p>
-
 ### 🚀 精选项目
 
 <table>
@@ -64,16 +56,6 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/SkychenLee/AgentDevGuide">🤖 AgentDevGuide</a></h3>
-      <p align="center">NextAgent 智能体平台的设计文档与开发指南 —— 包含 Recipe 规范、开源组件清单、特性规格与演进路线图。</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Agent-FF6F00?style=flat-square&logo=googlegemini&logoColor=white" />
-        <img src="https://img.shields.io/badge/LLM-7C3AED?style=flat-square&logo=huggingface&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/SkychenLee/ipcontroller">🛡️ ipcontroller</a></h3>
       <p align="center">基于 Web 的 SSH 连接管理系统，支持实时终端交互、IP 防火墙白名单/黑名单管理，以及多服务器统一白名单批量管理。</p>
       <p align="center">
@@ -82,7 +64,9 @@
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3 align="center"><a href="https://github.com/SkychenLee/SkychenLee.github.io">🌐 个人博客</a></h3>
       <p align="center">我的个人博客 —— 记录 AI Infra、Agent 工程实践与业余项目心得。</p>
       <p align="center">
